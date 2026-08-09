@@ -1,0 +1,166 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-green-50: #F0FDF4;
+  --primitive-color-green-100: #DCFCE7;
+  --primitive-color-green-200: #BBF7D0;
+  --primitive-color-green-300: #86EFAC;
+  --primitive-color-green-400: #4ADE80;
+  --primitive-color-green-500: #22C55E;
+  --primitive-color-green-600: #16A34A;
+  --primitive-color-green-700: #15803D;
+  --primitive-color-green-800: #166534;
+  --primitive-color-green-900: #14532D;
+  --primitive-color-green-950: #052E16;
+  --primitive-color-gray-50: #F8FAFC;
+  --primitive-color-gray-100: #F1F5F9;
+  --primitive-color-gray-200: #E2E8F0;
+  --primitive-color-gray-300: #CBD5E1;
+  --primitive-color-gray-400: #94A3B8;
+  --primitive-color-gray-500: #64748B;
+  --primitive-color-gray-600: #475569;
+  --primitive-color-gray-700: #334155;
+  --primitive-color-gray-800: #1E293B;
+  --primitive-color-gray-900: #0F172A;
+  --primitive-color-gray-950: #020617;
+  --primitive-color-red-500: #EF4444;
+  --primitive-color-red-600: #DC2626;
+  --primitive-color-red-700: #B91C1C;
+  --primitive-color-amber-100: #FEF3C7;
+  --primitive-color-amber-500: #F59E0B;
+  --primitive-color-amber-700: #B45309;
+  --primitive-color-white: #FFFFFF;
+  --primitive-spacing-0: 0;
+  --primitive-spacing-1: 0.25rem;
+  --primitive-spacing-2: 0.5rem;
+  --primitive-spacing-3: 0.75rem;
+  --primitive-spacing-4: 1rem;
+  --primitive-spacing-5: 1.25rem;
+  --primitive-spacing-6: 1.5rem;
+  --primitive-spacing-8: 2rem;
+  --primitive-spacing-10: 2.5rem;
+  --primitive-spacing-11: 2.75rem;
+  --primitive-spacing-12: 3rem;
+  --primitive-fontSize-xs: 0.75rem;
+  --primitive-fontSize-sm: 0.875rem;
+  --primitive-fontSize-base: 1rem;
+  --primitive-fontSize-lg: 1.125rem;
+  --primitive-fontSize-xl: 1.25rem;
+  --primitive-fontSize-2xl: 1.5rem;
+  --primitive-fontSize-3xl: 1.875rem;
+  --primitive-fontFamily-display: 'Lexend', system-ui, sans-serif;
+  --primitive-fontFamily-body: 'Source Sans 3', system-ui, sans-serif;
+  --primitive-fontFamily-mono: 'Fira Code', ui-monospace, monospace;
+  --primitive-lineHeight-tight: 1.25;
+  --primitive-lineHeight-normal: 1.5;
+  --primitive-radius-sm: 0.25rem;
+  --primitive-radius-md: 0.5rem;
+  --primitive-radius-lg: 0.75rem;
+  --primitive-size-touch: 2.75rem;
+}
+
+/* === SEMANTIC === */
+:root {
+  --color-background: #F8FAFC;
+  --color-foreground: #0F172A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #0F172A;
+  --color-primary: #15803D;
+  --color-primary-hover: #166534;
+  --color-primary-foreground: #FFFFFF;
+  --color-emphasis: #166534;
+  --color-emphasis-foreground: #FFFFFF;
+  --color-secondary: #F1F5F9;
+  --color-secondary-foreground: #0F172A;
+  --color-muted: #F1F5F9;
+  --color-muted-foreground: #475569;
+  --color-accent: #F0FDF4;
+  --color-accent-foreground: #14532D;
+  --color-destructive: #DC2626;
+  --color-destructive-foreground: #FFFFFF;
+  --color-warning: #B45309;
+  --color-warning-surface: #FEF3C7;
+  --color-border: #E2E8F0;
+  --color-input: #CBD5E1;
+  --color-ring: #15803D;
+  --color-brand: #16A34A;
+  --spacing-gutter: 1rem;
+  --spacing-section: 2rem;
+  --spacing-row: 0.75rem;
+  --typography-display-family: 'Lexend', system-ui, sans-serif;
+  --typography-body-family: 'Source Sans 3', system-ui, sans-serif;
+  --typography-numeric-family: 'Fira Code', ui-monospace, monospace;
+  --typography-body-size: 1rem;
+  --typography-body-leading: 1.5;
+}
+
+/* === COMPONENTS === */
+:root {
+  --button-bg: #15803D;
+  --button-fg: #FFFFFF;
+  --button-hover-bg: #166534;
+  --button-min-height: 2.75rem;
+  --button-padding-x: 1rem;
+  --button-radius: 0.5rem;
+  --button-font-size: 0.875rem;
+  --incident-row-bg: #FFFFFF;
+  --incident-row-bg-selected: #F0FDF4;
+  --incident-row-border: #E2E8F0;
+  --incident-row-min-height: 2.75rem;
+  --incident-row-padding-y: 0.75rem;
+  --incident-row-padding-x: 1rem;
+  --score-family: 'Fira Code', ui-monospace, monospace;
+  --score-color: #166534;
+  --score-size: 1.25rem;
+  --badge-hazard-bg: #DC2626;
+  --badge-hazard-fg: #FFFFFF;
+  --badge-asset-bg: #FEF3C7;
+  --badge-asset-fg: #B45309;
+  --badge-radius: 0.25rem;
+  --badge-font-size: 0.75rem;
+  --map-marker-default: #16A34A;
+  --map-marker-selected: #166534;
+  --map-marker-hazard: #DC2626;
+}
+
+html.dark {
+  --color-background: #0a0f1a;
+  --color-foreground: #e2e8f0;
+  --color-card: rgba(15, 23, 42, 0.8);
+  --color-card-foreground: #e2e8f0;
+  --color-primary: #22c55e;
+  --color-primary-hover: #16a34a;
+  --color-primary-foreground: #052e16;
+  --color-emphasis: #4ade80;
+  --color-emphasis-foreground: #052e16;
+  --color-secondary: rgba(30, 41, 59, 0.8);
+  --color-secondary-foreground: #e2e8f0;
+  --color-muted: rgba(30, 41, 59, 0.6);
+  --color-muted-foreground: #94a3b8;
+  --color-accent: rgba(20, 83, 45, 0.3);
+  --color-accent-foreground: #86efac;
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+  --color-warning: #f59e0b;
+  --color-warning-surface: rgba(180, 83, 9, 0.2);
+  --color-border: rgba(34, 197, 94, 0.15);
+  --color-input: rgba(51, 65, 85, 0.8);
+  --color-ring: #22c55e;
+  --color-brand: #4ade80;
+  --button-bg: #22c55e;
+  --button-fg: #052e16;
+  --button-hover-bg: #16a34a;
+  --incident-row-bg: rgba(15, 23, 42, 0.8);
+  --incident-row-bg-selected: rgba(20, 83, 45, 0.3);
+  --incident-row-border: rgba(34, 197, 94, 0.15);
+  --score-color: #4ade80;
+  --badge-hazard-bg: rgba(239, 68, 68, 0.2);
+  --badge-hazard-fg: #fca5a5;
+  --badge-asset-bg: rgba(245, 158, 11, 0.2);
+  --badge-asset-fg: #fcd34d;
+  --map-marker-default: #4ade80;
+  --map-marker-selected: #22c55e;
+  --map-marker-hazard: #ef4444;
+}
